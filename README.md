@@ -1,11 +1,11 @@
 <!-- mk-public-catalog-v1 -->
 <p><img src="isotipo.svg" width="64" alt="musuq kancha"></p>
 
-# musuq kancha #5
+# musuq kancha 4.5
 
 **Automatización de concursos de arquitectura**
 
-Desarrollo experimental · ficha pública
+Desarrollo experimental · documentación pública · acceso pendiente de validación
 
 [Ver ficha oficial](https://musuq-kancha.pages.dev/#/ficha/competition-os) · [Colección de instrumentos](https://github.com/laburbanrisk/laburbanrisk)
 
@@ -25,7 +25,9 @@ Los recuentos describen un plano de ejemplo; no acreditan un proceso de automati
 
 ## Acceso
 
-Esta es la documentación pública del instrumento #5. No contiene el motor, las bases de datos ni credenciales.
+Esta es la documentación pública del instrumento 4.5. No contiene el motor, las bases de datos ni credenciales.
+
+Acceso interactivo pendiente de validación; la documentación no equivale a una aplicación liberada.
 
 ---
 
