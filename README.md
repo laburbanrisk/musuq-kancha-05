@@ -7,7 +7,7 @@
 
 Desarrollo experimental · documentación pública · acceso pendiente de validación
 
-[Ver ficha oficial](https://musuq-kancha.pages.dev/#/ficha/competition-os) · [Colección de instrumentos](https://github.com/laburbanrisk/laburbanrisk)
+[Ver ficha oficial](https://musuqkancha.com/#/ficha/competition-os) · [Colección de instrumentos](https://github.com/laburbanrisk/laburbanrisk)
 
 ## Alcance
 
@@ -31,5 +31,5 @@ Acceso interactivo pendiente de validación; la documentación no equivale a una
 
 ---
 
-Miguel Angel Musucancha Restaure · [musuq kancha](https://musuq-kancha.pages.dev/)
+Miguel Angel Musucancha Restaure · [musuq kancha](https://musuqkancha.com/)
 
